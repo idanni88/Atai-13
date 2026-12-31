@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>הבר מצווה של עתי דוד מרציאנו | 04.03.2027</title>
+
+  <!-- תצוגה מקדימה לוואטסאפ (Open Graph) -->
+  <meta property="og:title" content="הבר מצווה של עתי דוד מרציאנו" />
+  <meta property="og:description" content="יום חמישי | 04.03.2027 • 09:00 בית הכנסת באר טוביה • 11:30 מסעדת רטטוי. נשמח לראותכם!" />
+  <meta property="og:image" content="https://YOUR-USERNAME.github.io/YOUR-REPO/preview.jpg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://YOUR-USERNAME.github.io/YOUR-REPO/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700&family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-cream: #FAF6F0;
+      --bg-sand: #EFE8DC;
+      --espresso: #3B2D24;
+      --espresso-mid: #5C4738;
+      --espresso-dark: #47362A;
+      --espresso-soft: #6E5D50;
+      --sand-border: #C4B39D;
+      --card-border: #E5DBCE;
+      --white: #FFFFFF;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Heebo', sans-serif;
+      background-color: var(--bg-cream);
+      color: var(--espresso);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 480px;
+      margin: 0 auto;
+      padding: 36px 20px 60px;
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      padding: 32px 24px;
+      box-shadow: 0 12px 32px rgba(59, 45, 36, 0.06);
+      text-align: center;
+    }
+
+    .bsd {
+      text-align: right;
+      font-size: 0.85rem;
+      color: var(--espresso-soft);
+      margin-bottom: 4px;
+    }
+
+    .kicker {
+      font-size: 0.9rem;
+      letter-spacing: 0.6px;
+      color: var(--espresso-mid);
+      font-weight: 500;
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      font-family: 'Frank Ruhl Libre', serif;
+      font-size: 2.25rem;
+      line-height: 1.15;
+      color: var(--espresso);
+      margin-bottom: 12px;
+    }
+
+    .date-pill {
+      display: inline-block;
+      background: var(--bg-sand);
+      color: var(--espresso);
+      border: 1px solid var(--sand-border);
+      padding: 6px 20px;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      margin-bottom: 24px;
+    }
+
+    .divider {
+      width: 60px;
+      height: 1px;
+      background: var(--sand-border);
+      margin: 24px auto;
+    }
+
+    .intro-text {
+      color: var(--espresso-soft);
+      font-size: 1rem;
+      margin-bottom: 8px;
+    }
+
+    .signature {
+      font-weight: 700;
+      color: var(--espresso);
+      margin-top: 12px;
+      font-size: 1.05rem;
+    }
+
+    .schedule {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin: 28px 0 10px;
+    }
+
+    .event-box {
+      background: var(--bg-sand);
+      border-radius: 14px;
+      padding: 18px 16px;
+      text-align: right;
+      border-right: 4px solid var(--espresso-mid);
+    }
+
+    .event-time {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--espresso-mid);
+    }
+
+    .event-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--espresso);
+      margin: 2px 0;
+    }
+
+    .event-location {
+      font-size: 0.95rem;
+      color: var(--espresso-soft);
+      margin-bottom: 12px;
+    }
+
+    .btn-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--espresso);
+      background: var(--white);
+      border: 1px solid var(--sand-border);
+      padding: 7px 14px;
+      border-radius: 8px;
+      transition: background 0.2s;
+    }
+
+    .btn-outline:hover { background: var(--bg-cream); }
+
+    .rsvp-section {
+      margin-top: 28px;
+      background: var(--white);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      padding: 28px 24px;
+      box-shadow: 0 12px 32px rgba(59, 45, 36, 0.06);
+    }
+
+    .rsvp-section h2 {
+      font-family: 'Frank Ruhl Libre', serif;
+      font-size: 1.6rem;
+      text-align: center;
+      margin-bottom: 6px;
+      color: var(--espresso);
+    }
+
+    .rsvp-sub {
+      text-align: center;
+      font-size: 0.9rem;
+      color: var(--espresso-soft);
+      margin-bottom: 20px;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+      text-align: right;
+    }
+
+    label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 500;
+      margin-bottom: 6px;
+      color: var(--espresso);
+    }
+
+    input, select {
+      width: 100%;
+      font-family: 'Heebo', sans-serif;
+      font-size: 0.95rem;
+      padding: 11px 12px;
+      border-radius: 10px;
+      border: 1px solid #D8CBB9;
+      background: var(--bg-cream);
+      color: var(--espresso);
+      outline: none;
+    }
+
+    input:focus, select:focus {
+      border-color: var(--espresso-mid);
+    }
+
+    .btn-submit {
+      width: 100%;
+      background: var(--espresso-mid);
+      color: var(--white);
+      border: none;
+      padding: 13px;
+      font-family: 'Heebo', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      border-radius: 12px;
+      cursor: pointer;
+      margin-top: 8px;
+      transition: background 0.2s;
+    }
+
+    .btn-submit:hover { background: var(--espresso-dark); }
+    .btn-submit:disabled { opacity: 0.7; cursor: not-allowed; }
+
+    .status-msg {
+      text-align: center;
+      margin-top: 14px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      display: none;
+    }
+    .status-msg.success { color: var(--espresso-mid); display: block; }
+    .status-msg.error { color: #A13A3A; display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="bsd">בס״ד</div>
+      <div class="kicker">אנו שמחים להזמינכם לחגוג עמנו את בר המצווה של</div>
+      <h1>עתי דוד מרציאנו</h1>
+      <div class="date-pill">יום חמישי &bull; 04.03.2027</div>
+
+      <p class="intro-text">
+        משפחה וחברים אהובים,<br />
+        נשמח לראותכם איתנו ברגע המיוחד והמרגש<br />
+        של עתי דוד בהגיעו למצוות.
+      </p>
+      <div class="signature">עידן, אור, הראל ומילי מרציאנו</div>
+
+      <div class="divider"></div>
+
+      <div class="schedule">
+        <div class="event-box">
+          <div class="event-time">09:00</div>
+          <div class="event-title">עלייה לתורה</div>
+          <div class="event-location">בית הכנסת, מושב באר טוביה</div>
+          <div class="btn-row">
+            <a class="btn-outline" target="_blank" href="https://waze.com/ul?q=בית%20הכנסת%20מושב%20באר%20טוביה&navigate=yes">ניווט ב־Waze</a>
+          </div>
+        </div>
+
+        <div class="event-box">
+          <div class="event-time">11:30</div>
+          <div class="event-title">חגיגת בר המצווה</div>
+          <div class="event-location">מסעדת רטטוי</div>
+          <div class="btn-row">
+            <a class="btn-outline" target="_blank" href="https://waze.com/ul?q=מסעדת%20רטטוי&navigate=yes">ניווט ב־Waze</a>
+            <a class="btn-outline" target="_blank" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=הבר+מצווה+של+עתי+דוד+מרציאנו&dates=20270304T070000Z/20270304T133000Z&details=09:00+עלייה+לתורה+בבית+הכנסת+באר+טוביה+%7C+11:30+חגיגה+במסעדת+רטטוי&location=מסעדת+רטטוי">הוספה ליומן</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="rsvp-section" id="rsvp">
+      <h2>אישור הגעה</h2>
+      <p class="rsvp-sub">נשמח לדעת אם ניפגש, כדי שנוכל להיערך בהתאם</p>
+
+      <form id="rsvpForm">
+        <div class="form-group">
+          <label for="fullName">שם מלא / שם משפחה *</label>
+          <input type="text" id="fullName" name="fullName" required placeholder="לדוגמה: משפחת כהן" />
+        </div>
+
+        <div class="form-group">
+          <label for="status">מגיעים? *</label>
+          <select id="status" name="status" required>
+            <option value="מגיע/ה בשמחה">כן, מגיעים בשמחה!</option>
+            <option value="לא אגיע">לצערי לא נוכל להגיע</option>
+            <option value="עדיין לא בטוח">עדיין לא בטוח/ה</option>
+          </select>
+        </div>
+
+        <div id="attendingDetails">
+          <div class="form-group">
+            <label for="guests">מספר מגיעים</label>
+            <select id="guests" name="guests">
+              <option value="1">1</option>
+              <option value="2" selected>2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="eventPart">מגיעים ל:</label>
+            <select id="eventPart" name="eventPart">
+              <option value="עלייה לתורה ומסעדה">גם לעלייה לתורה וגם למסעדת רטטוי</option>
+              <option value="רק עלייה לתורה">רק לעלייה לתורה (09:00)</option>
+              <option value="רק מסעדה">רק למסעדת רטטוי (11:30)</option>
+            </select>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-submit" id="submitBtn">שליחת אישור הגעה</button>
+        <div id="statusMsg" class="status-msg"></div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyiVTlsZ13mweo7Ar-9FHYkxSCpse2sjdiFe8KBOeVNawHzragjeFX1Dj_VTDsnoNhR/exec';
+
+    const statusSelect = document.getElementById('status');
+    const attendingDetails = document.getElementById('attendingDetails');
+    const guestsSelect = document.getElementById('guests');
+    const form = document.getElementById('rsvpForm');
+    const submitBtn = document.getElementById('submitBtn');
+    const statusMsg = document.getElementById('statusMsg');
+
+    statusSelect.addEventListener('change', () => {
+      const notComing = statusSelect.value === 'לא אגיע';
+      attendingDetails.style.display = notComing ? 'none' : 'block';
+      if (notComing) guestsSelect.value = '0';
+      else if (guestsSelect.value === '0') guestsSelect.value = '2';
+    });
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'שולח...';
+      statusMsg.className = 'status-msg';
+
+      const payload = {
+        fullName: document.getElementById('fullName').value.trim(),
+        status: statusSelect.value,
+        guests: statusSelect.value === 'לא אגיע' ? 0 : Number(guestsSelect.value),
+        eventPart: statusSelect.value === 'לא אגיע' ? '-' : document.getElementById('eventPart').value
+      };
+
+      try {
+        await fetch(SCRIPT_URL, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        statusMsg.textContent = 'תודה! אישור ההגעה נקלט בהצלחה.';
+        statusMsg.classList.add('success');
+        form.reset();
+        attendingDetails.style.display = 'block';
+      } catch (err) {
+        statusMsg.textContent = 'אופס, הייתה תקלה בשליחה. נסו שוב בעוד רגע.';
+        statusMsg.classList.add('error');
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'שליחת אישור הגעה';
+      }
+    });
+  </script>
+</body>
+</html>
